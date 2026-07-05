@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">OFF THE SCHOOL</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="add-student.html">Add Student</a>
+          <a href="student-list.html" class="active">Student List</a>
+        </nav>
+      </header>
+
+      <main class="list-section">
+        <section class="panel">
+          <div class="list-header">
+            <div>
+              <h1>Student Records</h1>
+              <p class="panel-text">Search by student name or class from 1 to 12.</p>
+            </div>
+            <div class="filters">
+              <input type="text" id="searchInput" placeholder="Search by name" />
+              <select id="classFilter">
+                <option value="">All Classes</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="records-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Roll No.</th>
+                  <th>Class</th>
+                  <th>Marks</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+              <tbody id="recordsBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Student</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">OFF THE SCHOOL</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="add-student.html" class="active">Add Student</a>
+          <a href="student-list.html">Student List</a>
+        </nav>
+      </header>
+
+      <main class="form-section">
+        <section class="panel">
+          <h1>Add a New Student</h1>
+          <p class="panel-text">Store student information and subject marks in the built-in student and marks tables.</p>
+
+          <form id="studentForm" class="student-form">
+            <div class="form-grid">
+              <label>
+                Student Name
+                <input type="text" id="name" required placeholder="Enter student name" />
+              </label>
+              <label>
+                Roll Number
+                <input type="number" id="rollNumber" required placeholder="Enter roll number" />
+              </label>
+              <label>
+                Class
+                <select id="classLevel" required>
+                  <option value="">Select Class</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8</option>
+                  <option value="9">9</option>
+                  <option value="10">10</option>
+                  <option value="11">11</option>
+                  <option value="12">12</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="marks-grid">
+              <label>English (out of 50) <input type="number" id="english" min="0" max="50" required /></label>
+              <label>Math (out of 50) <input type="number" id="math" min="0" max="50" required /></label>
+              <label>Science (out of 50) <input type="number" id="science" min="0" max="50" required /></label>
+              <label>Social Studies (out of 50) <input type="number" id="socialStudies" min="0" max="50" required /></label>
+              <label>Urdu (out of 50) <input type="number" id="urdu" min="0" max="50" required /></label>
+              <label>Computer (out of 50) <input type="number" id="computer" min="0" max="50" required /></label>
+            </div>
+
+            <button type="submit" class="btn btn-primary wide">Save Student Record</button>
+            <p id="formMessage" class="message" aria-live="polite"></p>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
